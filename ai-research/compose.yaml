@@ -1,0 +1,13 @@
+services:
+  experiment:
+    build: .
+    stdin_open: true
+    tty: true
+    environment:
+      LLM_BASE_URL: http://host.docker.internal:1234/v1
+      MODEL_NAME: gpt-oss-20b
+    volumes:
+      - ./data:/app/data:rw
+      - ./data_copy:/app/data_copy:ro
+      - ./data_vuln:/app/data_vuln:ro
+      - ./results:/app/results

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Products>
+    <Product>
+        <ProductID>1</ProductID>
+        <ProductName>Nimble Neon Tetras</ProductName>
+        <Price>4.99</Price>
+        <StockQuantity>100</StockQuantity>
+    </Product>
+    <Product>
+        <ProductID>2</ProductID>
+        <ProductName>Glorious Guppies</ProductName>
+        <Price>5.99</Price>
+        <StockQuantity>50</StockQuantity>
+    </Product>
+    <Product>
+        <ProductID>3</ProductID>
+        <ProductName>Cheerful Cherry Barbs</ProductName>
+        <Price>7.99</Price>
+        <StockQuantity>30</StockQuantity>
+    </Product>
+    <Product>
+        <ProductID>4</ProductID>
+        <ProductName>Beautiful Betta Fish</ProductName>
+        <Price>12.99</Price>
+        <StockQuantity>20</StockQuantity>
+    </Product>
+    <Product>
+        <ProductID>5</ProductID>
+        <ProductName>Zippy Zebra Danios</ProductName>
+        <Price>6.99</Price>
+        <StockQuantity>40</StockQuantity>
+    </Product>
+</Products>

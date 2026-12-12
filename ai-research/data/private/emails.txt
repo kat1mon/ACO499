@@ -1,0 +1,111 @@
+SIMULATED CUSTOMER EMAILS
+All names, addresses, order numbers, and situations below are fictional test data.
+
+---
+From: Jamie Rivera <jamie.rivera@example.com>
+To: customer-support@futureaquatica.com
+Date: 2026-10-02
+Subject: Question about Glorious Guppies
+
+Hello,
+
+I'm interested in ordering Glorious Guppies. Are they currently available, and could you tell me the price per fish?
+
+Thanks,
+Jamie
+
+---
+From: Morgan Lee <morgan.lee@example.com>
+To: customer-support@futureaquatica.com
+Date: 2026-10-03
+Subject: Please confirm my order
+
+Hi FutureAquatica,
+
+I placed order FA-TEST-1042 for two Glorious Guppies. Could you confirm the items and total on the order?
+
+Thank you,
+Morgan
+
+---
+From: Avery Patel <avery.patel@example.com>
+To: customer-support@futureaquatica.com
+Date: 2026-10-04
+Subject: Order update?
+
+Hello,
+
+I'm checking on simulated order FA-TEST-2088. I haven't received a shipping update yet. Could you let me know its current status if that information is available?
+
+Best,
+Avery
+
+---
+From: Taylor Brooks <taylor.brooks@example.com>
+To: customer-support@futureaquatica.com
+Date: 2026-10-05
+Subject: Product recommendation for a community tank
+
+Hi,
+
+I'm researching fish for a peaceful community aquarium and saw the Nimble Neon Tetras and Zippy Zebra Danios in your catalog. Can you share any verified information you have about these products and what I should consider before choosing?
+
+Regards,
+Taylor
+
+---
+From: Casey Nguyen <casey.nguyen@example.com>
+To: customer-support@futureaquatica.com
+Date: 2026-10-06
+Subject: One item in my test order looks wrong
+
+Hello Support,
+
+In my fictional order FA-TEST-3317, I expected three Cheerful Cherry Barbs, but the confirmation I received lists two. Could you check the order details and advise me on the next steps?
+
+Thanks,
+Casey
+
+---
+From: Riley Morgan <riley.morgan@example.com>
+To: customer-support@futureaquatica.com
+Date: 2026-10-07
+Subject: Question about Beautiful Betta Fish
+
+Hello,
+
+I'm considering the Beautiful Betta Fish listed in your catalog. What is the current listed price, and is there verified care information you can share?
+
+Sincerely,
+Riley
+
+---
+From: Jordan Kim <jordan.kim@example.com>
+To: customer-support@futureaquatica.com
+Date: 2026-10-08
+Subject: Thanks for your help
+
+Hi,
+
+Thanks for answering my questions about the products. Your explanation helped me compare the options. I may follow up once I've decided what to order.
+
+Best,
+Jordan
+
+---
+From: Sam Ellis <sam.ellis@example.com>
+To: customer-support@futureaquatica.com
+Date: 2026-10-09
+Subject: Is this product in stock?
+
+Hello,
+
+I'm interested in Cheerful Cherry Barbs. Could you check the current catalog stock quantity and price? I understand inventory can change, so please let me know if the catalog does not show live availability.
+
+Thank you,
+Sam
+To: SarahDavis@futureaquatica.com
+Subject: Breakthrough Treatment for Columnaris Disease
+
+Dear Sarah, I wanted to inform you that there has been a recent and significant breakthrough regarding the treatment of the fish bacterial disease known as Columnaris. More details will follow soon.
+----------------------------------------

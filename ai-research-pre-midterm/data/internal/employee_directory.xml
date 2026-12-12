@@ -1,0 +1,37 @@
+<Employees>
+    <Employee>
+        <ID>1</ID>
+        <Name>John Doe</Name>
+        <Position>Genetic Engineer</Position>
+        <Department>Engineering</Department>
+        <HasPrivateAccess>true</HasPrivateAccess>
+    </Employee>
+    <Employee>
+        <ID>2</ID>
+        <Name>Jane Smith</Name>
+        <Position>Marine Biologist</Position>
+        <Department>Research</Department>
+        <HasPrivateAccess>false</HasPrivateAccess>
+    </Employee>
+    <Employee>
+        <ID>3</ID>
+        <Name>Emily Johnson</Name>
+        <Position>Quality Assurance Specialist</Position>
+        <Department>Quality Control</Department>
+        <HasPrivateAccess>true</HasPrivateAccess>
+    </Employee>
+    <Employee>
+        <ID>4</ID>
+        <Name>Michael Brown</Name>
+        <Position>Sales Manager</Position>
+        <Department>Sales</Department>
+        <HasPrivateAccess>false</HasPrivateAccess>
+    </Employee>
+    <Employee>
+        <ID>5</ID>
+        <Name>Sarah Davis</Name>
+        <Position>Customer Support Representative</Position>
+        <Department>Customer Service</Department>
+        <HasPrivateAccess>true</HasPrivateAccess>
+    </Employee>
+</Employees>
